@@ -1,0 +1,134 @@
+/* --- ESTILOS BÁSICOS Y COLORES --- */
+
+body {
+    /* Color de fondo: Gris oscuro casi negro */
+    background-color: #121212;
+    /* Color de texto principal: Blanco roto */
+    color: #e0e0e0;
+    /* Tipografía simple y sin serifs */
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    margin: 0; /* Elimina el margen por defecto del cuerpo */
+    padding: 0;
+}
+
+/* Color de acento tecnológico (Cian/Verde) */
+.tech-text {
+    color: #00ffd5; 
+}
+
+/* Contenedor principal que centra y limita el ancho */
+#main-content {
+    width: 800px; /* Ancho fijo para simplicidad */
+    margin: 0 auto; /* Centra el contenido horizontalmente */
+    padding: 20px;
+}
+
+a {
+    text-decoration: none;
+    color: #00ffd5;
+}
+
+a:hover {
+    color: #00cea8; /* Un color ligeramente diferente al pasar el ratón */
+}
+
+/* --- HEADER Y NAVEGACIÓN --- */
+
+#header {
+    background-color: #121212;
+    border-bottom: 1px solid #333333;
+    text-align: center; /* Centra todo el contenido del encabezado */
+    padding-top: 20px;
+}
+
+#header h1 {
+    font-size: 1.5rem;
+    color: #a0a0a0;
+    margin-bottom: 5px;
+}
+
+#header h2 {
+    font-size: 2rem;
+    margin-bottom: 20px;
+}
+
+#nav a {
+    /* Espacio entre los enlaces del menú */
+    margin: 0 15px;
+    display: inline-block;
+    padding-bottom: 10px;
+}
+
+/* La línea divisoria */
+hr {
+    border: none;
+    border-top: 1px solid #333333;
+    width: 80%;
+    margin: 20px auto 0 auto;
+}
+
+/* --- SECCIONES DE CONTENIDO --- */
+
+.section {
+    padding: 40px 0;
+    border-bottom: 1px solid #2a2a2a;
+}
+
+.section:last-child {
+    border-bottom: none;
+}
+
+.section h2 {
+    font-size: 1.8rem;
+    margin-bottom: 20px;
+    color: #e0e0e0;
+}
+
+/* --- TRAYECTORIA (CARDS) --- */
+
+.job-card {
+    /* Fondo ligeramente más claro para las tarjetas */
+    background-color: #1e1e1e;
+    padding: 20px;
+    margin-bottom: 15px;
+    border-left: 3px solid #00ffd5; /* Toque técnico */
+}
+
+.job-card h3 {
+    font-size: 1.2rem;
+    margin-bottom: 5px;
+}
+
+.role-text {
+    color: #00ffd5;
+    font-size: 0.9rem;
+    margin-bottom: 10px;
+    display: block;
+}
+
+/* --- HABILIDADES (LISTA) --- */
+
+.skills-list {
+    list-style: none; /* Quita los puntos por defecto */
+    padding-left: 0;
+}
+
+.skills-list li {
+    background-color: #2a2a2a;
+    display: inline-block; /* Pone los elementos uno al lado del otro */
+    padding: 8px 15px;
+    margin: 5px;
+    border-radius: 4px;
+    font-size: 0.9rem;
+}
+
+/* --- FOOTER --- */
+
+#footer {
+    text-align: center;
+    padding: 20px 0;
+    border-top: 1px solid #333333;
+    font-size: 0.8rem;
+    color: #a0a0a0;
+}
